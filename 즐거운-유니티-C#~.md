@@ -10,7 +10,7 @@
 소수 - float (값 뒤에 **f**를 꼭 붙여준다)  
 문자열 - string  
 ```
-int age = 32;
+int age = 32;             // =라는 기호는 32라는 값을 age라는 박스에 담는다걸 뜻함
 float height = 176.5;
 string name = "오영택";
 ```  
