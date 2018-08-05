@@ -24,10 +24,10 @@ int a = 2;
 a++;  //a값을 1 증가시킨다.
 a--;  //a값을 1 감소시킨다.
 ```  
-2.Script 만들기
+2.Script 만들기 ( Visual Studio 2017 사용 )
 ---
 * class - 코드를 모아놓는 기본단위  
-(MonoBehaviour - 유니티에서 class를 만들면 기본적으로 적어줘야하는 코드)  
+(MonoBehaviour - 유니티에서 class를 만들면 기본적으로 적어줘야하는 코드 정도로 생각)  
   
   - void Start () - 게임시작시 한번 실행  
   - void Update () - 매 프레임마다 실행  
