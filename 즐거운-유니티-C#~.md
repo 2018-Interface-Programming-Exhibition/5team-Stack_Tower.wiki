@@ -30,20 +30,19 @@ a--;  //a값을 1 감소시킨다.
 * 지역 변수: 메소드 안에 선언한 변수 
 ```c#
 public class Ball : MonoBehavior {
-int count = 1; //멤버변수
+int count = 1; //멤버변수 선언
+local++; // 이 경우엔 오류 뜸 "아직 본 적 없는 변수이기 때문"
+
 // Start 메소드 생략
 
 void Update () {
 int local=0; //지역변수
 
-Debug.Log(local);  
-Debug.Log(count);
-local=local+1;  // 실행시키면 local은 계속 0이 나오고
-count=count+1;  // count는 1,2,3,...이 나온다.
+Debug.Log(count); // 메소드 안에서 멤버 변수를 갖다 쓸 수 있다
+count=count+1;  // 실행시키면 count는 1,2,3...을 출력한다!
 }
 ```
-why? 변수 local은 Update 메소드의 **지역 변수**라 값이 매번 초기화됨.  
-반면에 변수 count는 **멤버 변수**라 값이 유지되어 1,2,3...으로 출력됨.  
+
  
 2.Script 만들기 ( Visual Studio 2017 사용 )
 ---
