@@ -24,6 +24,27 @@ int a = 2;
 a++;  //a값을 1 증가시킨다.
 a--;  //a값을 1 감소시킨다.
 ```  
+1.1변수 위치
+---
+* 멤버 변수: 어떤 메소드에도 포함돼있지 않음 (class에 포함)
+* 지역 변수: 메소드 안에 선언한 변수 
+```c#
+public class Ball : MonoBehavior {
+int count = 1; //멤버변수
+// Start 메소드 생략
+
+void Update () {
+int local=0; //지역변수
+
+Debug.Log(local);  
+Debug.Log(count);
+local=local+1;  // 실행시키면 local은 계속 0이 나오고
+count=count+1;  // count는 1,2,3,...이 나온다.
+}
+```
+why? 변수 local은 Update 메소드의 **지역 변수**라 값이 매번 초기화됨.  
+반면에 변수 count는 **멤버 변수**라 값이 유지되어 1,2,3...으로 출력됨.  
+ 
 2.Script 만들기 ( Visual Studio 2017 사용 )
 ---
 * class - 코드를 모아놓는 기본단위  
@@ -33,7 +54,7 @@ a--;  //a값을 1 감소시킨다.
   - void Update () - 매 프레임마다 실행  
     각각은 메소드라고 부름(Start Method, Update Method)  
     위 메소드는 유니티에서 직접 호출해주기 때문에 별도로 호출안해도 실행됨  
-    But, 새로운 메소드는 작성자가 직접 호출해줘야한다. 
+    But, 메소드를 새로 만들었을 땐 따로 호출해줘야한다. 
  
 2-1.Script 적용
 ---
