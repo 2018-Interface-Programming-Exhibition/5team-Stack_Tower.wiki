@@ -8,6 +8,8 @@ true, false 반환
  
 true, false 반환  
 
+> 모바일 기기에서는 터치한 위치와 같다(중요)
+
 ### Input.mousePosition   
 > 어디가 눌렸는지. 마우스 위치 알려줌
 
