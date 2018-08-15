@@ -4,7 +4,13 @@
 
 > 오브젝트의 rotation 바꾸기(360º)  
 
-**transform.localEulerAngles = new Vector3( , , );**  
+transform.**localEulerAngles = new Vector3( , , );**  
 
 ### 2. 키를 한번만 눌러서 반응하는..
-**Input.GetKeyDown(KeyCode.Space);** //spacebar에 대해서 반응  
+**Input.GetKeyDown(KeyCode.Space);**  
+//spacebar에 대해서 반응  
+
+> 점프!
+
+GetComponent<Rigidbody>().**AddForce(Vector.up)**
+up 부분이 힘의 크기인데, 큰 힘을 주려면 up*100 이런식으로 바꾼다
