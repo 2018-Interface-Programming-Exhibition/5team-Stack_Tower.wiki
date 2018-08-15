@@ -23,6 +23,8 @@ collision.gameObject.transform.position;
  //direction.normalized는 direction의 크기를 1로 정규화 시킨것!
  direction = direction.normalized * 1000; // 곧 크기가 1000임.
  
+}
+```
 
 ### 충돌은 Collider가 하는거임
 Collider끼리 부딪혔을 때 OnCollisionEnter가 호출
