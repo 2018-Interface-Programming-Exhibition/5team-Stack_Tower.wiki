@@ -8,9 +8,9 @@ transform.**localEulerAngles = new Vector3( , , );**
 
 ### 2. 키를 한번만 눌러서 반응하는..
 **Input.GetKeyDown(KeyCode.Space);**  
-//spacebar에 대해서 반응  
+//spacebar에 대해서 반응 true, false 반환  
 
 > 점프!
 
-GetComponent<Rigidbody>().**AddForce(Vector.up)**
-up 부분이 힘의 크기인데, 큰 힘을 주려면 up*100 이런식으로 바꾼다
+GetComponent<Rigidbody>().**AddForce(Vector.up)**  
+up 부분이 힘의 크기인데, 더 큰 힘을 주려면 up*100 이런식으로 바꾼다
