@@ -17,12 +17,14 @@ void OnCollisionEnter( Collision a ) //a가 충돌한 물체
 void OnCollisionEnter( Collision a )
 {
  Vector3 direction = transform.position - 
-collision.gameObject.transform.position;
+a.gameObject.transform.position;
  
  //direction 은 방향과 크기를 가진 '힘'으로 생각
  //direction.normalized는 direction의 크기를 1로 정규화 시킨것!
  direction = direction.normalized * 1000; // 곧 크기가 1000임.
  
+ // 구한 방향으로 힘을 주자! AddForce(direction)
+ a.gameObject.GetComponent<Rigidbody>().AddForce(direction);
 }
 ```
 
