@@ -14,3 +14,7 @@ transform.**localEulerAngles = new Vector3( , , );**
 
 GetComponent<Rigidbody>().**AddForce(Vector.up)**  
 up 부분이 힘의 크기인데, 더 큰 힘을 주려면 up*100 이런식으로 바꾼다
+
+> 누르는 순간이 아니라 떼는 순간을 원한다면?
+
+Input.GetKeyUp( );
