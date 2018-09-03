@@ -8,13 +8,15 @@ true, false 반환
  
 true, false 반환  
 
-> 모바일 기기에서는 터치한 위치와 같다(중요)
+모바일 기기에서는 터치한 위치와 같다(중요)
 
 ### Input.mousePosition   
 > 어디가 눌렸는지. 마우스 위치 알려줌
 
 ( x,y,z ) 좌표 반환  
 
-> Input.mousePostion.x 이면 x좌표 반환  
+Input.mousePostion.x 이면 x좌표 반환  
 
 
+### Input.GetAxis("Horizontal")  
+> 수평방향 입력 값 반환 ( <- = -1, 미입력 = 0, -> = 1 )
