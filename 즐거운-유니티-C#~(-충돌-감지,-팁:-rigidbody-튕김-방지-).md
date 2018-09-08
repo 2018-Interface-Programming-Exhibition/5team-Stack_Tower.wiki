@@ -31,3 +31,15 @@ a.gameObject.transform.position;
 ### 충돌은 Collider가 하는거임
 Collider끼리 부딪혔을 때 OnCollisionEnter가 호출
 >  그래서 복잡한 캐릭터의 경우 Collider라도 단순화해서 씀
+
+
+### rigidbody끼리 튕김/밀림 현상 방지  
+```c#
+ private void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.tag == "Bird")
+            collision.gameObject.GetComponent<Rigidbody>().isKinematic = true;
+    //서로 닿았을 때 밀림 방지
+    }
+```
+
