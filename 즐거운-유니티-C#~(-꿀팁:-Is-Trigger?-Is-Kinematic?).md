@@ -3,3 +3,5 @@
 
 ### Is Kinematic  
 중력의 영향을 받지 않게 해줌
+
+> http://noviacommunity.tistory.com/entry/Unity-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EC%99%80-%EC%A0%81%EC%9D%98-%EC%B6%A9%EB%8F%8C%EC%B2%98%EB%A6%AC
