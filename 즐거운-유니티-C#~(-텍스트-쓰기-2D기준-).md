@@ -14,6 +14,8 @@ Text Mesh는 말 그대로 이런 폴리곤이 모여서 텍스트(문자열)을
 [character size] 글자크기의 width, height에 맞춰 사이즈 변경   
 [line spacing] 줄간격   
 [Anchor] 글자가 쓰여지는 위치 aaaaaaa~~~aaa 를 써보고 'Upper left'일때, 'Middle center'일 때로 바꿔보면 이해가능   
+> [Anchor]로 글자 위치를 바꾸려고 하면 안됨 Inspector창에서 Position값 변경시켜서 해결하쇼  
+
 [Alignment]정렬   
 [tab size] 탭키 누르면 글자가 그냥 띄어쓰기하는 것보다 더 띄어쓰기 되는데 그 간격을 조절해줌  
  ``이하생략``
